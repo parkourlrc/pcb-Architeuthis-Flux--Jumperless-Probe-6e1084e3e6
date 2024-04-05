@@ -27,6 +27,22 @@ GPIO 19 ---------------------------------'----------------/\/\/\/\/\----------> 
 
 ```
 
+
+Or you can put an LED on there and the signal from the probe will light it up when it's active
+
+```
+
+GPIO 18 ---------------------------------,
+                        |                |
+                  ~1KΩ  Z                |
+                        Z                |
+                        |                 |-  Button
+                        |                |                  ~2.2KΩ
+                       \ /↘︎  LED         |
+                        Ť ↘︎              |
+GPIO 19 ---------------------------------'----------------/\/\/\/\/\----------> Probe
+
+```
 And with this thing and a Jumperess, you can do this:
 
 
